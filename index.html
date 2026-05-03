@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ランダムポケモン</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>✨ ランダムポケモン</h1>
+    <p class="subtitle">ボタンを押してポケモンをゲット！</p>
+
+    <div class="card" id="card">
+      <div class="placeholder" id="placeholder">
+        <span class="pokeball">◎</span>
+        <p>ボタンを押してね</p>
+      </div>
+
+      <div class="pokemon hidden" id="pokemon">
+        <div class="number" id="number">#000</div>
+        <div class="sprite-wrap">
+          <img id="sprite" src="" alt="" />
+        </div>
+        <div class="name" id="name">—</div>
+        <div class="types" id="types"></div>
+
+        <div class="stats" id="stats"></div>
+
+        <div class="detail-row">
+          <div class="detail-item">
+            <span class="detail-label">たかさ</span>
+            <span class="detail-value" id="height">—</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">おもさ</span>
+            <span class="detail-value" id="weight">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="loading hidden" id="loading">
+        <div class="spinner"></div>
+      </div>
+    </div>
+
+    <button class="btn" id="rollBtn">🎲 ランダムにゲット！</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
